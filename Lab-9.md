@@ -6,7 +6,7 @@ Ashlyn Lippert and Seth Daniel
 
 **Date:**
 
-April 8th, 2025
+April 9th, 2025
 
 ## Introduction
    In this lab, we implemented a PID (Proportional-Integral-Derivative) feedback control system on an Arduino-based robot to maintain a fixed distance from a wall using an ultrasonic distance sensor. The PID controller continuously calculates the error between a manually defined setpoint and the actual measured distance, and adjusts the robot’s motor output to minimize that error. By tuning the proportional, integral, and derivative gains, we aimed to achieve stable and responsive control of the robot's position. This exercise demonstrated the fundamental principles of feedback control systems, which are widely used in modern engineering applications, and provided hands-on experience with implementing a PID algorithm using the PID_v2 library in Arduino.
@@ -184,3 +184,7 @@ Tuning the PID values was a key part of the process. Higher proportional gains (
 Using the PID_v2 library simplified implementation and allowed us to focus on tuning and real-time behavior. The experiment highlighted how PID parameters and hardware limitations influence performance, providing valuable insight into real-world feedback systems.
 
 ## Conclusion:
+
+In conclusion, Lab 9 gave us a chance to see how a PID feedback controller works by using it to help a robot keep a steady distance from a wall. By adjusting the Kp, Ki, and Kd values, we were able to improve how smoothly and accurately the robot responded to changes in distance. The PID_v2 library made it easier to set up the controller and focus on how different settings affected the robot’s movement.
+
+This lab helped us better understand how feedback control systems work in real time. We learned that tuning the PID values takes some trial and error, and small changes can make a big difference in how the robot behaves. It also showed how both the software and the physical parts of a system can affect its performance.
