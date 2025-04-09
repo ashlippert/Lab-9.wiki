@@ -125,7 +125,7 @@ alt "Motor Circuit Code 4" width="400"/>
 
 ## Test Equipment
 
-1. Computer with Arduino IDE and MIT App Inventor 2
+1. Computer with Arduino IDE
    
 ## Test Procedures
 
